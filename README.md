@@ -12,7 +12,7 @@
 
 ---
 
-### `About Me`
+### About Me
 
 <img align="right" src="./mono-art.svg" width="185" alt="Monochrome Cube" />
 
@@ -28,7 +28,7 @@ Hey there! I'm **Mohammed** (**`dev.S2l`**) — an **AI & Data Analysis** studen
 
 <div align="center">
 
-### `Technologies`
+### Technologies
 
 <img src="https://img.shields.io/badge/PYTHON-0d1117?style=for-the-badge&logo=python&logoColor=white" />
 <img src="https://img.shields.io/badge/TYPESCRIPT-0d1117?style=for-the-badge&logo=typescript&logoColor=white" />
@@ -47,11 +47,11 @@ Hey there! I'm **Mohammed** (**`dev.S2l`**) — an **AI & Data Analysis** studen
 
 <div align="center">
 
-### `Top Projects`
+### Top Projects
 
-<a href="https://aau-ai.online"><img src="./mcard-aau.svg" width="49%" alt="aau-ai.online" /></a> <a href="https://github.com/2xx0/github-intelligence"><img src="./mcard-ghintel.svg" width="49%" alt="github-intelligence" /></a>
+<a href="https://aau-ai.online"><img src="./mcard-aau-v2.svg" width="49%" alt="aau-ai.online" /></a> <a href="https://github.com/2xx0/github-intelligence"><img src="./mcard-ghintel-v2.svg" width="49%" alt="github-intelligence" /></a>
 
-<a href="https://github.com/2xx0/liberty-proxy"><img src="./mcard-liberty.svg" width="49%" alt="liberty-proxy" /></a> <a href="https://github.com/2xx0/levant3d"><img src="./mcard-levant.svg" width="49%" alt="levant3d" /></a>
+<a href="https://github.com/2xx0/liberty-proxy"><img src="./mcard-liberty-v2.svg" width="49%" alt="liberty-proxy" /></a> <a href="https://github.com/2xx0/levant3d"><img src="./mcard-levant-v2.svg" width="49%" alt="levant3d" /></a>
 
 </div>
 
@@ -59,7 +59,7 @@ Hey there! I'm **Mohammed** (**`dev.S2l`**) — an **AI & Data Analysis** studen
 
 <div align="center">
 
-### `Statistics`
+### Statistics
 
 <img src="./mono-stats.svg" width="100%" alt="GitHub Statistics" />
 
