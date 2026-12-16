@@ -1,32 +1,39 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 216 368" width="216" height="368" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 216 376" width="216" height="376" fill="none">
   <defs>
     <clipPath id="pill_gh">
-      <rect x="0.5" y="0.5" width="215" height="367" rx="107.5"/>
+      <rect x="0.5" y="0.5" width="215" height="375" rx="107.5"/>
     </clipPath>
+    <radialGradient id="tg_gh" cx="50%" cy="35%" r="55%">
+      <stop offset="0%" stop-color="#a78bfa" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#050507" stop-opacity="0"/>
+    </radialGradient>
   </defs>
   <g clip-path="url(#pill_gh)">
-    <rect width="216" height="164" fill="#000000"/>
-    <rect y="164" width="216" height="204" fill="#27272a"/>
-    <text x="108" y="102" text-anchor="middle" fill="#ffffff" font-family="ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="30" font-weight="800" letter-spacing="-0.8">intel</text>
+    <rect width="216" height="168" fill="#050507"/>
+    <rect width="216" height="168" fill="url(#tg_gh)"/>
+    <rect y="168" width="216" height="208" fill="#232327"/>
+    <line x1="0" y1="168" x2="216" y2="168" stroke="#34343a" stroke-width="1"/>
+    <g transform="translate(92,50)" stroke="#a78bfa" stroke-width="2.2" stroke-linecap="round"><circle cx="16" cy="16" r="10"/><path d="M16 10v6l4 2.5"/></g>
+    <text x="108" y="122" text-anchor="middle" fill="#fafafa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="1.4">INTEL</text>
   </g>
-  <rect x="0.5" y="0.5" width="215" height="367" rx="107.5" stroke="#3f3f46"/>
+  <rect x="0.5" y="0.5" width="215" height="375" rx="107.5" stroke="#34343a"/>
 
   <!-- Overlapping seam badge -->
-  <circle cx="34" cy="164" r="15" fill="#a78bfa"/>
-  <g transform="translate(26,156)" stroke="#09090b" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none">
+  <circle cx="34" cy="168" r="14.5" fill="#a78bfa"/>
+  <g transform="translate(26,160)" stroke="#09090b" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none">
     <circle cx="8" cy="8" r="5"/><path d="M8 5v3l2 1.5"/>
   </g>
 
-  <!-- Editorial title & description -->
-  <text x="22" y="206" fill="#ffffff" font-family="Georgia, 'Times New Roman', serif" font-size="23" font-weight="700">GitHub Intel</text>
-  <text x="22" y="230" fill="#e4e4e7" font-family="Georgia, 'Times New Roman', serif" font-size="11.5">AI portfolio analyzer</text>
-  <text x="22" y="246" fill="#e4e4e7" font-family="Georgia, 'Times New Roman', serif" font-size="11.5">&amp; skill mapping.</text>
+  <!-- Clean modern sans typography -->
+  <text x="22" y="206" fill="#fafafa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="-0.3">GitHub Intel</text>
+  <text x="22" y="229" fill="#a1a1aa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400">AI portfolio analyzer</text>
+  <text x="22" y="246" fill="#a1a1aa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400">&amp; skill mapping.</text>
 
-  <rect x="22" y="266" width="98" height="24" rx="12" fill="#3f3f46"/>
-  <text x="71" y="281.5" text-anchor="middle" fill="#f4f4f5" font-family="Georgia, serif" font-size="11" font-weight="600">TypeScript</text>
-  <rect x="22" y="296" width="90" height="24" rx="12" fill="#3f3f46"/>
-  <text x="67" y="311.5" text-anchor="middle" fill="#f4f4f5" font-family="Georgia, serif" font-size="11" font-weight="600">Analytics</text>
-  <rect x="119" y="296" width="59" height="24" rx="12" fill="#3f3f46"/>
-  <text x="148.5" y="311.5" text-anchor="middle" fill="#f4f4f5" font-family="Georgia, serif" font-size="11" font-weight="600">React</text>
+  <rect x="22" y="266" width="92" height="23" rx="11.5" fill="#34343a" stroke="#4b4b53" stroke-width="0.75"/>
+  <text x="68" y="281.5" text-anchor="middle" fill="#e4e4e7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500">TypeScript</text>
+  <rect x="22" y="295" width="85" height="23" rx="11.5" fill="#34343a" stroke="#4b4b53" stroke-width="0.75"/>
+  <text x="64.5" y="310.5" text-anchor="middle" fill="#e4e4e7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500">Analytics</text>
+  <rect x="113" y="295" width="56" height="23" rx="11.5" fill="#34343a" stroke="#4b4b53" stroke-width="0.75"/>
+  <text x="141" y="310.5" text-anchor="middle" fill="#e4e4e7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500">React</text>
 
 </svg>
