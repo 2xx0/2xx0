@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 216 376" width="216" height="376" fill="none">
+  <defs>
+    <clipPath id="cp_lib">
+      <rect x="0.5" y="0.5" width="215" height="375" rx="107.5"/>
+    </clipPath>
+    <radialGradient id="rg_lib" cx="50%" cy="32%" r="55%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#050507" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <g clip-path="url(#cp_lib)">
+    <rect width="216" height="162" fill="#050507"/>
+    <rect width="216" height="162" fill="url(#rg_lib)"/>
+    <rect y="162" width="216" height="214" fill="#1c1c20"/>
+    <line x1="0" y1="162" x2="216" y2="162" stroke="#2e2e34" stroke-width="1"/>
+    <g transform="translate(91,39)" fill="#38bdf8"><path d="M2 5.5L15.5 3.6v12.8H2V5.5zm15 10.9H32V2L17 4.1v12.3zM2 18.4h13.5v12.8L2 29.3V18.4zm15 0H32V34l-15-2.1V18.4z"/></g>
+    <text x="108" y="106" text-anchor="middle" fill="#fafafa" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="21" font-weight="700" letter-spacing="1.6">LIBERTY</text>
+  </g>
+
+  <rect x="0.5" y="0.5" width="215" height="375" rx="107.5" stroke="#2e2e34"/>
+
+  <!-- Seam icon -->
+  <circle cx="34" cy="162" r="14" fill="#38bdf8"/>
+  <g transform="translate(26,154)" stroke="#09090b" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M8 1.5l5 2v4c0 3.5-2.2 5.8-5 7-2.8-1.2-5-3.5-5-7v-4l5-2z"/>
+  </g>
+
+  <!-- Title + clean 2-line description -->
+  <text x="22" y="202" fill="#fafafa" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="19.5" font-weight="700">Liberty Proxy</text>
+  <text x="22" y="224" fill="#a1a1aa" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11.5">Advanced WARP proxy</text>
+  <text x="22" y="241" fill="#a1a1aa" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11.5">client for Windows.</text>
+
+  <rect x="22" y="262" width="172" height="5" rx="2.5" fill="#38bdf8"/>
+
+  <rect x="22" y="280" width="89" height="22" rx="11" fill="#2e2e34" stroke="#3f3f46" stroke-width="0.75"/>
+  <circle cx="32" cy="291" r="3.5" fill="#38bdf8"/>
+  <text x="40" y="294.5" fill="#e4e4e7" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600">Win32 100%</text>
+  <rect x="117" y="280" width="54" height="22" rx="11" fill="#2e2e34" stroke="#3f3f46" stroke-width="0.75"/>
+  <circle cx="127" cy="291" r="3.5" fill="#a1a1aa"/>
+  <text x="135" y="294.5" fill="#e4e4e7" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600">WARP</text>
+
+</svg>
