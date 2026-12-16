@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 422 132" width="422" height="132" fill="none">
+  <rect x="0.5" y="0.5" width="421" height="131" rx="14" fill="#0d1117" stroke="#238636"/>
+  <rect x="20" y="20" width="74" height="22" rx="11" fill="#0f291a" stroke="#238636"/>
+  <text x="57" y="34.5" text-anchor="middle" fill="#3fb950" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="600">FLAGSHIP</text>
+  <text x="400" y="35" text-anchor="end" fill="#71717a" font-family="ui-monospace, Consolas, monospace" font-size="12">aau-ai.online ↗</text>
+  <text x="20" y="70" fill="#fafafa" font-family="ui-sans-serif, Segoe UI, sans-serif" font-size="20" font-weight="700">aau-ai.online</text>
+  <text x="20" y="94" fill="#a1a1aa" font-family="ui-sans-serif, Segoe UI, sans-serif" font-size="13">AI-powered academic workspace &amp; student intelligence.</text>
+  <text x="20" y="114" fill="#52525b" font-family="ui-monospace, Consolas, monospace" font-size="11">AI  •  React  •  Node.js  •  PostgreSQL</text>
+</svg>
