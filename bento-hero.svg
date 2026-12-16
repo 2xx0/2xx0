@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 210" width="860" height="210" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="860" y2="210" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#09090b"/>
+      <stop offset="100%" stop-color="#111115"/>
+    </linearGradient>
+    <radialGradient id="spot" cx="84%" cy="22%" r="48%">
+      <stop offset="0%" stop-color="#3fb950" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#09090b" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#ffffff" fill-opacity="0.06"/>
+    </pattern>
+  </defs>
+
+  <rect width="860" height="210" rx="16" fill="url(#bg)"/>
+  <rect width="860" height="210" rx="16" fill="url(#dots)"/>
+  <rect width="860" height="210" rx="16" fill="url(#spot)"/>
+  <rect x="0.5" y="0.5" width="859" height="209" rx="15.5" stroke="#27272a"/>
+
+  <!-- Status pill -->
+  <rect x="34" y="28" width="212" height="28" rx="14" fill="#18181b" stroke="#27272a"/>
+  <circle cx="50" cy="42" r="4" fill="#3fb950"/>
+  <text x="63" y="46" fill="#d4d4d8" font-family="ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="12" font-weight="500">Building aau-ai.online</text>
+
+  <!-- Main identity -->
+  <text x="34" y="106" fill="#fafafa" font-family="ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="40" font-weight="800" letter-spacing="-0.8">Mohammed <tspan fill="#71717a" font-weight="500">/ xS2h</tspan></text>
+  <text x="34" y="138" fill="#a1a1aa" font-family="ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="15.5" font-weight="400">Bridging Data &amp; Design — AI Systems, Data Analysis &amp; Full-Stack Engineering.</text>
+
+  <!-- Minimal stack tags -->
+  <rect x="34" y="158" width="68" height="24" rx="6" fill="#18181b" stroke="#27272a"/>
+  <text x="68" y="174" text-anchor="middle" fill="#a1a1aa" font-family="ui-monospace, Consolas, monospace" font-size="11.5">Python</text>
+
+  <rect x="110" y="158" width="92" height="24" rx="6" fill="#18181b" stroke="#27272a"/>
+  <text x="156" y="174" text-anchor="middle" fill="#a1a1aa" font-family="ui-monospace, Consolas, monospace" font-size="11.5">TypeScript</text>
+
+  <rect x="210" y="158" width="64" height="24" rx="6" fill="#18181b" stroke="#27272a"/>
+  <text x="242" y="174" text-anchor="middle" fill="#a1a1aa" font-family="ui-monospace, Consolas, monospace" font-size="11.5">React</text>
+
+  <rect x="282" y="158" width="76" height="24" rx="6" fill="#18181b" stroke="#27272a"/>
+  <text x="320" y="174" text-anchor="middle" fill="#a1a1aa" font-family="ui-monospace, Consolas, monospace" font-size="11.5">Node.js</text>
+
+  <rect x="366" y="158" width="94" height="24" rx="6" fill="#18181b" stroke="#27272a"/>
+  <text x="413" y="174" text-anchor="middle" fill="#a1a1aa" font-family="ui-monospace, Consolas, monospace" font-size="11.5">PostgreSQL</text>
+
+  <!-- Right side minimal info block -->
+  <rect x="614" y="28" width="212" height="154" rx="12" fill="#121216" stroke="#27272a"/>
+  <text x="634" y="56" fill="#71717a" font-family="ui-monospace, Consolas, monospace" font-size="11">LOCATION</text>
+  <text x="634" y="75" fill="#e4e4e7" font-family="ui-sans-serif, Segoe UI, sans-serif" font-size="13.5" font-weight="600">Amman, Jordan</text>
+
+  <line x1="634" y1="90" x2="806" y2="90" stroke="#27272a"/>
+
+  <text x="634" y="110" fill="#71717a" font-family="ui-monospace, Consolas, monospace" font-size="11">FOCUS</text>
+  <text x="634" y="129" fill="#e4e4e7" font-family="ui-sans-serif, Segoe UI, sans-serif" font-size="13.5" font-weight="600">AI &amp; Data Analysis</text>
+
+  <line x1="634" y1="144" x2="806" y2="144" stroke="#27272a"/>
+
+  <text x="634" y="164" fill="#71717a" font-family="ui-monospace, Consolas, monospace" font-size="11">HANDLE</text>
+  <text x="700" y="164" fill="#3fb950" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="600">@2xx0</text>
+</svg>
