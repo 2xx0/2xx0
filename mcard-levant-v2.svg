@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 422 154" width="422" height="154" fill="none">
+  <defs>
+    <linearGradient id="bg_lev2" x1="0" y1="0" x2="422" y2="154" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#141418"/>
+      <stop offset="100%" stop-color="#09090c"/>
+    </linearGradient>
+    <radialGradient id="gl_lev2" cx="15%" cy="15%" r="55%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#09090c" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="421" height="153" rx="14" fill="url(#bg_lev2)" stroke="#27272a"/>
+  <rect x="0.5" y="0.5" width="421" height="153" rx="14" fill="url(#gl_lev2)"/>
+
+  <!-- Top row: pill badge + repo/link -->
+  <rect x="22" y="18" width="72" height="21" rx="10.5" fill="#18181b" stroke="#3f3f46" stroke-width="0.75"/>
+  <text x="58" y="32" text-anchor="middle" fill="#d4d4d8" font-family="Consolas, Menlo, monospace" font-size="10" font-weight="700" letter-spacing="0.5">PUBLIC</text>
+  <text x="400" y="32" text-anchor="end" fill="#71717a" font-family="Consolas, Menlo, monospace" font-size="11.5">2xx0/levant3d ↗</text>
+
+  <!-- Monochrome icon + Title -->
+  <g transform="translate(22,52)" stroke="#fafafa" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M10 2l7.5 4.2v7.6L10 18l-7.5-4.2V6.2L10 2z"/><path d="M10 10v8M10 10l7.5-3.8M10 10L2.5 6.2"/>
+  </g>
+  <text x="52" y="69" fill="#fafafa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="-0.3">levant3d</text>
+
+  <!-- Description -->
+  <text x="22" y="94" fill="#a1a1aa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5">Modern 3D commerce &amp; interactive web platform.</text>
+
+  <!-- Monochrome language progress bar -->
+  <rect x="22" y="108" width="366" height="4" rx="2" fill="#ffffff"/>
+  <rect x="391" y="108" width="12" height="4" rx="2" fill="#52525b"/>
+
+
+  <!-- Language breakdown -->
+  <text x="22" y="134" fill="#d4d4d8" font-family="Consolas, Menlo, monospace" font-size="11">JS 96.9%  •  CSS 3.1%</text>
+</svg>
