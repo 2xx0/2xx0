@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 220" width="860" height="220" fill="none">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#e5e5e5" stop-opacity="0.14"/>
+      <stop offset="55%" stop-color="#141414" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#050505"/>
+    </linearGradient>
+    <clipPath id="clipB">
+      <rect x="0.5" y="0.5" width="859" height="219" rx="12"/>
+    </clipPath>
+    <pattern id="dither" width="6" height="6" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="0.8" fill="#ffffff" fill-opacity="0.10"/>
+    </pattern>
+  </defs>
+
+  <g clip-path="url(#clipB)">
+    <rect width="860" height="220" fill="#070708"/>
+    <rect width="860" height="220" fill="url(#sky)"/>
+    <rect width="860" height="150" fill="url(#dither)"/>
+
+    <!-- Monochrome mountain/dune silhouette matching Benjamin style -->
+    <path d="M0 175 C120 125, 230 165, 360 132 C490 98, 620 155, 860 118 L860 220 L0 220 Z" fill="#141416"/>
+    <path d="M0 192 C160 148, 300 188, 470 154 C620 125, 740 176, 860 152 L860 220 L0 220 Z" fill="#0a0a0c"/>
+    <path d="M350 220 C395 194, 435 178, 462 156 C445 178, 420 198, 392 220 Z" fill="#d4d4d8" fill-opacity="0.35"/>
+
+    <text x="430" y="92" text-anchor="middle" fill="#fafafa" font-family="Consolas, 'Courier New', monospace" font-size="38" font-weight="700" letter-spacing="4">dev.S2l</text>
+    <text x="430" y="122" text-anchor="middle" fill="#a1a1aa" font-family="Consolas, 'Courier New', monospace" font-size="13.5" letter-spacing="2">&lt;/&gt;  bridging data &amp; design  •  from pixels to patterns</text>
+  </g>
+  <rect x="0.5" y="0.5" width="859" height="219" rx="12" stroke="#27272a"/>
+</svg>
