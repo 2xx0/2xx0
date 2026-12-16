@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 216 368" width="216" height="368" fill="none">
+  <defs>
+    <clipPath id="pill_lib">
+      <rect x="0.5" y="0.5" width="215" height="367" rx="107.5"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#pill_lib)">
+    <rect width="216" height="164" fill="#000000"/>
+    <rect y="164" width="216" height="204" fill="#27272a"/>
+    <text x="108" y="102" text-anchor="middle" fill="#ffffff" font-family="ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="30" font-weight="800" letter-spacing="-0.8">liberty</text>
+  </g>
+  <rect x="0.5" y="0.5" width="215" height="367" rx="107.5" stroke="#3f3f46"/>
+
+  <!-- Overlapping seam badge -->
+  <circle cx="34" cy="164" r="15" fill="#38bdf8"/>
+  <g transform="translate(26,156)" stroke="#09090b" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M8 1.5l5 2v4c0 3.5-2.2 5.8-5 7-2.8-1.2-5-3.5-5-7v-4l5-2z"/>
+  </g>
+
+  <!-- Editorial title & description -->
+  <text x="22" y="206" fill="#ffffff" font-family="Georgia, 'Times New Roman', serif" font-size="23" font-weight="700">Liberty</text>
+  <text x="22" y="230" fill="#e4e4e7" font-family="Georgia, 'Times New Roman', serif" font-size="11.5">Advanced WARP proxy</text>
+  <text x="22" y="246" fill="#e4e4e7" font-family="Georgia, 'Times New Roman', serif" font-size="11.5">client for Windows.</text>
+
+  <rect x="22" y="266" width="75" height="24" rx="12" fill="#3f3f46"/>
+  <text x="59.5" y="281.5" text-anchor="middle" fill="#f4f4f5" font-family="Georgia, serif" font-size="11" font-weight="600">Windows</text>
+  <rect x="104" y="266" width="52" height="24" rx="12" fill="#3f3f46"/>
+  <text x="130" y="281.5" text-anchor="middle" fill="#f4f4f5" font-family="Georgia, serif" font-size="11" font-weight="600">WARP</text>
+  <rect x="22" y="296" width="75" height="24" rx="12" fill="#3f3f46"/>
+  <text x="59.5" y="311.5" text-anchor="middle" fill="#f4f4f5" font-family="Georgia, serif" font-size="11" font-weight="600">Network</text>
+
+</svg>
