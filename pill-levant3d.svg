@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 216 368" width="216" height="368" fill="none">
+  <defs>
+    <clipPath id="pill_lev">
+      <rect x="0.5" y="0.5" width="215" height="367" rx="107.5"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#pill_lev)">
+    <rect width="216" height="164" fill="#000000"/>
+    <rect y="164" width="216" height="204" fill="#27272a"/>
+    <text x="108" y="102" text-anchor="middle" fill="#ffffff" font-family="ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="30" font-weight="800" letter-spacing="-0.8">levant</text>
+  </g>
+  <rect x="0.5" y="0.5" width="215" height="367" rx="107.5" stroke="#3f3f46"/>
+
+  <!-- Overlapping seam badge -->
+  <circle cx="34" cy="164" r="15" fill="#fbbf24"/>
+  <g transform="translate(26,156)" stroke="#09090b" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M8 1.5L14 5v6l-6 3.5L2 11V5l6-3.5z"/><path d="M8 8v6.5M8 8l6-3M8 8L2 5"/>
+  </g>
+
+  <!-- Editorial title & description -->
+  <text x="22" y="206" fill="#ffffff" font-family="Georgia, 'Times New Roman', serif" font-size="23" font-weight="700">Levant 3D</text>
+  <text x="22" y="230" fill="#e4e4e7" font-family="Georgia, 'Times New Roman', serif" font-size="11.5">Modern 3D commerce</text>
+  <text x="22" y="246" fill="#e4e4e7" font-family="Georgia, 'Times New Roman', serif" font-size="11.5">&amp; showcase web.</text>
+
+  <rect x="22" y="266" width="98" height="24" rx="12" fill="#3f3f46"/>
+  <text x="71" y="281.5" text-anchor="middle" fill="#f4f4f5" font-family="Georgia, serif" font-size="11" font-weight="600">Full-Stack</text>
+  <rect x="127" y="266" width="59" height="24" rx="12" fill="#3f3f46"/>
+  <text x="156.5" y="281.5" text-anchor="middle" fill="#f4f4f5" font-family="Georgia, serif" font-size="11" font-weight="600">UI/UX</text>
+  <rect x="22" y="296" width="52" height="24" rx="12" fill="#3f3f46"/>
+  <text x="48" y="311.5" text-anchor="middle" fill="#f4f4f5" font-family="Georgia, serif" font-size="11" font-weight="600">Web</text>
+
+</svg>
