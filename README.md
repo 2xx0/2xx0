@@ -45,18 +45,25 @@ Hey there! I'm **Mohammed** (**`dev.S2l`**) — an **AI & Data Analysis** studen
 
 ---
 
+<div align="center">
+
 ### `Top Projects`
 
-- [![AAU AI](https://img.shields.io/badge/AAU--AI.ONLINE-0d1117?style=flat-square&logo=vercel&logoColor=white)](https://aau-ai.online) &nbsp; AI-powered academic workspace & student platform (`JS 77.6% • CSS 11.6% • HTML 10.2%`)
-- [![GitHub Intel](https://img.shields.io/badge/GITHUB--INTELLIGENCE-0d1117?style=flat-square&logo=github&logoColor=white)](https://github.com/2xx0/github-intelligence) &nbsp; AI portfolio analyzer with transparent skill mapping (`Python 53.8% • TypeScript 45.2%`)
-- [![Liberty Proxy](https://img.shields.io/badge/LIBERTY--PROXY-0d1117?style=flat-square&logo=windows&logoColor=white)](https://github.com/2xx0/liberty-proxy) &nbsp; Advanced WARP proxy client engineered for Windows (`Win32 Native`)
-- [![Levant 3D](https://img.shields.io/badge/LEVANT3D-0d1117?style=flat-square&logo=javascript&logoColor=white)](https://github.com/2xx0/levant3d) &nbsp; Modern 3D commerce & interactive showcase web (`JS 96.9% • CSS 3.1%`)
+<a href="https://aau-ai.online"><img src="./mcard-aau.svg" width="49%" alt="aau-ai.online" /></a> <a href="https://github.com/2xx0/github-intelligence"><img src="./mcard-ghintel.svg" width="49%" alt="github-intelligence" /></a>
+
+<a href="https://github.com/2xx0/liberty-proxy"><img src="./mcard-liberty.svg" width="49%" alt="liberty-proxy" /></a> <a href="https://github.com/2xx0/levant3d"><img src="./mcard-levant.svg" width="49%" alt="levant3d" /></a>
+
+</div>
 
 ---
 
 <div align="center">
 
 ### `Statistics`
+
+<img src="./mono-stats.svg" width="100%" alt="GitHub Statistics" />
+
+<br /><br />
 
 <img src="https://streak-stats.demolab.com?user=2xx0&hide_border=false&background=0d1117&border=30363d&stroke=21262d&ring=ffffff&fire=ffffff&currStreakNum=ffffff&sideNums=e6edf3&currStreakLabel=ffffff&sideLabels=8b949e&dates=6e7681" alt="GitHub Streak" />
 
