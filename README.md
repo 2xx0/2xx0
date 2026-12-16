@@ -1,17 +1,15 @@
 <div align="center">
 
-<img src="./bento-hero.svg" width="860" alt="Mohammed / xS2h" />
+<img src="./bento-hero.svg" width="100%" alt="Mohammed / xS2h" />
 
 <br /><br />
 
-<p align="center">
-  <a href="https://aau-ai.online"><img src="./tile-aau.svg" width="422" alt="aau-ai.online" /></a>&nbsp;&nbsp;<a href="https://github.com/2xx0/github-intelligence"><img src="./tile-ghintel.svg" width="422" alt="github-intelligence" /></a>
-  <br />
-  <a href="https://github.com/2xx0/liberty-proxy"><img src="./tile-liberty.svg" width="422" alt="liberty-proxy" /></a>&nbsp;&nbsp;<a href="https://github.com/2xx0/levant3d"><img src="./tile-levant3d.svg" width="422" alt="levant3d" /></a>
-</p>
+<a href="https://aau-ai.online"><img src="./tile-aau.svg" width="49%" alt="aau-ai.online" /></a> <a href="https://github.com/2xx0/github-intelligence"><img src="./tile-ghintel.svg" width="49%" alt="github-intelligence" /></a>
+
+<a href="https://github.com/2xx0/liberty-proxy"><img src="./tile-liberty.svg" width="49%" alt="liberty-proxy" /></a> <a href="https://github.com/2xx0/levant3d"><img src="./tile-levant3d.svg" width="49%" alt="levant3d" /></a>
 
 <br />
 
-<img src="./contrib-heatmap.svg" width="860" alt="Activity Heatmap" />
+<img src="./contrib-heatmap.svg" width="100%" alt="Activity Heatmap" />
 
 </div>
