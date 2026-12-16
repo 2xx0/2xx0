@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 192" width="860" height="192" fill="none">
+  <!-- Left Card: GitHub Overview -->
+  <rect x="0.5" y="0.5" width="421" height="191" rx="12" fill="#0d1117" stroke="#30363d"/>
+  <text x="24" y="34" fill="#fafafa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="700">dev.S2l — GitHub Overview</text>
+  <line x1="24" y1="48" x2="397" y2="48" stroke="#21262d"/>
+
+  <text x="24" y="76" fill="#8b949e" font-family="Consolas, Menlo, monospace" font-size="12.5">Repositories</text>
+  <text x="397" y="76" text-anchor="end" fill="#fafafa" font-family="Consolas, Menlo, monospace" font-size="13" font-weight="700">36 (19 Public / 17 Private)</text>
+
+  <text x="24" y="106" fill="#8b949e" font-family="Consolas, Menlo, monospace" font-size="12.5">Total Stars</text>
+  <text x="397" y="106" text-anchor="end" fill="#fafafa" font-family="Consolas, Menlo, monospace" font-size="13" font-weight="700">2</text>
+
+  <text x="24" y="136" fill="#8b949e" font-family="Consolas, Menlo, monospace" font-size="12.5">Primary Stack</text>
+  <text x="397" y="136" text-anchor="end" fill="#e4e4e7" font-family="Consolas, Menlo, monospace" font-size="12.5">JS • TS • Python • React</text>
+
+  <text x="24" y="166" fill="#8b949e" font-family="Consolas, Menlo, monospace" font-size="12.5">Flagship</text>
+  <text x="397" y="166" text-anchor="end" fill="#ffffff" font-family="Consolas, Menlo, monospace" font-size="12.5" font-weight="700">aau-ai.online</text>
+
+  <!-- Right Card: Top Languages (Monochrome) -->
+  <rect x="438.5" y="0.5" width="421" height="191" rx="12" fill="#0d1117" stroke="#30363d"/>
+  <text x="462" y="34" fill="#fafafa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="700">Most Used Languages</text>
+  <line x1="462" y1="48" x2="835" y2="48" stroke="#21262d"/>
+
+  <!-- Monochrome segmented bar (373px total) -->
+  <rect x="462" y="64" width="142" height="8" rx="4" fill="#ffffff"/>
+  <rect x="607" y="64" width="99" height="8" rx="4" fill="#a1a1aa"/>
+  <rect x="709" y="64" width="56" height="8" rx="4" fill="#71717a"/>
+  <rect x="768" y="64" width="56" height="8" rx="4" fill="#52525b"/>
+  <rect x="827" y="64" width="10" height="8" rx="4" fill="#3f3f46"/>
+
+  <!-- Legend rows -->
+  <circle cx="468" cy="100" r="4" fill="#ffffff"/>
+  <text x="480" y="104" fill="#e4e4e7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5">JavaScript</text>
+  <text x="630" y="104" text-anchor="end" fill="#8b949e" font-family="Consolas, Menlo, monospace" font-size="12">38.5%</text>
+
+  <circle cx="660" cy="100" r="4" fill="#a1a1aa"/>
+  <text x="672" y="104" fill="#e4e4e7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5">TypeScript</text>
+  <text x="835" y="104" text-anchor="end" fill="#8b949e" font-family="Consolas, Menlo, monospace" font-size="12">26.9%</text>
+
+  <circle cx="468" cy="130" r="4" fill="#71717a"/>
+  <text x="480" y="134" fill="#e4e4e7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5">Python</text>
+  <text x="630" y="134" text-anchor="end" fill="#8b949e" font-family="Consolas, Menlo, monospace" font-size="12">15.4%</text>
+
+  <circle cx="660" cy="130" r="4" fill="#52525b"/>
+  <text x="672" y="134" fill="#e4e4e7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5">HTML</text>
+  <text x="835" y="134" text-anchor="end" fill="#8b949e" font-family="Consolas, Menlo, monospace" font-size="12">15.4%</text>
+
+  <circle cx="468" cy="160" r="4" fill="#3f3f46"/>
+  <text x="480" y="164" fill="#e4e4e7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5">Jupyter</text>
+  <text x="630" y="164" text-anchor="end" fill="#8b949e" font-family="Consolas, Menlo, monospace" font-size="12">3.8%</text>
+</svg>
