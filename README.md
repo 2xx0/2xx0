@@ -4,11 +4,9 @@
 
 <br /><br />
 
-<a href="https://aau-ai.online"><img src="./tile-aau.svg" width="49%" alt="aau-ai.online" /></a> <a href="https://github.com/2xx0/github-intelligence"><img src="./tile-ghintel.svg" width="49%" alt="github-intelligence" /></a>
+<a href="https://aau-ai.online"><img src="./pill-aau.svg" width="24%" alt="AAU AI" /></a> <a href="https://github.com/2xx0/github-intelligence"><img src="./pill-ghintel.svg" width="24%" alt="GitHub Intel" /></a> <a href="https://github.com/2xx0/liberty-proxy"><img src="./pill-liberty.svg" width="24%" alt="Liberty Proxy" /></a> <a href="https://github.com/2xx0/levant3d"><img src="./pill-levant3d.svg" width="24%" alt="Levant 3D" /></a>
 
-<a href="https://github.com/2xx0/liberty-proxy"><img src="./tile-liberty.svg" width="49%" alt="liberty-proxy" /></a> <a href="https://github.com/2xx0/levant3d"><img src="./tile-levant3d.svg" width="49%" alt="levant3d" /></a>
-
-<br />
+<br /><br />
 
 <img src="./contrib-heatmap.svg" width="100%" alt="Activity Heatmap" />
 
