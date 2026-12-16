@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 48" width="900" height="48" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 44" width="900" height="44" fill="none">
   <defs>
     <linearGradient id="fline" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#27272a" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#f5d061" stop-opacity="0.65"/>
-      <stop offset="100%" stop-color="#27272a" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#21262d" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#3fb950" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#21262d" stop-opacity="0"/>
     </linearGradient>
   </defs>
-  <rect x="40" y="14" width="820" height="1" fill="url(#fline)"/>
-  <text x="450" y="36" text-anchor="middle" fill="#71717a" font-family="Consolas, monospace" font-size="12">crafted in dark mode  •  xS2h (2xx0)</text>
+  <rect x="40" y="12" width="820" height="1" fill="url(#fline)"/>
+  <text x="450" y="34" text-anchor="middle" fill="#6e7681" font-family="Consolas, monospace" font-size="12">2xx0@github ~ $ exit 0</text>
 </svg>
